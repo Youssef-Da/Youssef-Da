@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="372" viewBox="0 0 900 372" role="img" aria-label="Estat i recorregut de Youssef: Batxillerat i treball de recerca finalitzats, cursant CFGS ASIX">
+<style>
+text{font-family:'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace;font-size:14px;white-space:pre}
+.l{opacity:0;animation:in .35s ease-out forwards}
+.b{fill:#3fb0e8;font-weight:bold}.w{fill:#e6edf3}.d{fill:#7c93a8}.g{fill:#3fd68a;font-weight:bold}.y{fill:#f2c14e;font-weight:bold}.c{fill:#7cc9f0}
+.cur{fill:#3fb0e8;opacity:0;animation:blink 1s steps(1) 5.2s infinite}
+@keyframes in{to{opacity:1}}
+@keyframes blink{0%{opacity:1}50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.l{animation:none;opacity:1}.cur{animation:none;opacity:1}}
+</style>
+<rect x="1" y="1" width="898" height="370" rx="12" fill="#0a111a" stroke="#1793d1" stroke-width="1.5"/>
+<path d="M1 36H899" stroke="#16324a"/>
+<circle cx="22" cy="19" r="6" fill="#ff5f57"/><circle cx="42" cy="19" r="6" fill="#febc2e"/><circle cx="62" cy="19" r="6" fill="#28c840"/>
+<text x="450" y="24" text-anchor="middle" class="c">systemd — estat actual</text>
+<text xml:space="preserve" x="28" y="68" class="l" style="animation-delay:0.30s"><tspan class="b">youssef@arch</tspan><tspan class="w"> ~ ❯ systemctl status youssef</tspan></text>
+<text xml:space="preserve" x="28" y="98" class="l" style="animation-delay:0.90s"><tspan class="g">● </tspan><tspan class="w">youssef.service - Estudiant d&#x27;Administració de Sistemes</tspan></text>
+<text xml:space="preserve" x="28" y="120" class="l" style="animation-delay:1.10s"><tspan class="d">     Loaded: </tspan><tspan class="w">loaded (/home/youssef; </tspan><tspan class="g">enabled</tspan><tspan class="w">)</tspan></text>
+<text xml:space="preserve" x="28" y="142" class="l" style="animation-delay:1.30s"><tspan class="d">     Active: </tspan><tspan class="g">active (running)</tspan><tspan class="w"> · aprenent cada dia</tspan></text>
+<text xml:space="preserve" x="28" y="164" class="l" style="animation-delay:1.50s"><tspan class="d">      Tasks: </tspan><tspan class="w">sistemes · xarxes · programació</tspan></text>
+<text xml:space="preserve" x="28" y="202" class="l" style="animation-delay:2.20s"><tspan class="b">youssef@arch</tspan><tspan class="w"> ~ ❯ journalctl -u youssef</tspan></text>
+<text xml:space="preserve" x="28" y="232" class="l" style="animation-delay:2.80s"><tspan class="w">[</tspan><tspan class="g">  OK  </tspan><tspan class="w">] Finalitzat: Batxillerat</tspan></text>
+<text xml:space="preserve" x="28" y="254" class="l" style="animation-delay:3.30s"><tspan class="w">[</tspan><tspan class="g">  OK  </tspan><tspan class="w">] Finalitzat: treball de recerca, aplicació Android en Kotlin</tspan></text>
+<text xml:space="preserve" x="28" y="276" class="l" style="animation-delay:3.80s"><tspan class="w">[</tspan><tspan class="y">  ..  </tspan><tspan class="w">] En execució: CFGS ASIX</tspan></text>
+<text xml:space="preserve" x="28" y="298" class="l" style="animation-delay:4.30s"><tspan class="w">[</tspan><tspan class="y">  ..  </tspan><tspan class="w">] En execució: Linux, Docker i scripts</tspan></text>
+<text xml:space="preserve" x="28" y="338" class="l" style="animation-delay:5.00s"><tspan class="b">youssef@arch</tspan><tspan class="w"> ~ ❯ </tspan></text>
+<rect class="cur" x="171" y="325" width="9" height="17"/>
+</svg>

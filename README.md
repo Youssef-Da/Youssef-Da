@@ -1,60 +1,48 @@
-╔═══════════════════════════════════════════════════════════════════════════════════╗
-
-```
-   _____    _________._______  ___
-  /  _  \  /   _____/|   \   \/  /
- /  /_\  \ \_____  \ |   |\     / 
-/    |    \/        \|   |/     \ 
-\____|__  /_______  /|___/___/\  \
-        \/        \/           \_/
-```
-
-```
-ㅤㅤㅤ       ⣴⣿⣦⠀⠀⠀⠀⠀⠀⠀⠀     Nom: Youssef D.
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢻⣿⣿⠂⠀⠀⠀⠀⠀⠀⠀⠀    
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣴⣿⣿⣀⠀⠀⠀⠀⠀⠀⠀⠀    Estudis:  - Batxillerat
-⠀⠀⠀⠀⠀⠀⠀⢠⣾⣿⣿⣿⣿⣿⣿⣦⠀                   - CFGS Administració de sistemes informàtics en xarxa
-⠀⠀⠀⠀⠀⠀⣴⣿⢿⣷⠒⠲⣾⣾⣿⣿
-⠀⠀⠀⠀⣴⣿⠟⠁⠀⢿⣿⠁⣿⣿⣿⠻⣿⣄⠀⠀⠀⠀  Aficions: Informàtica, videojocs, història
-⠀⠀⣠⡾⠟⠁⠀⠀⠀⢸⣿⣸⣿⣿⣿⣆⠙⢿⣷⡀⠀ ⠀ Punts forts: - Capacitat per treballar en equip  ⠀
-⣰⡿⠋⠀⠀⠀⠀⠀⠀⢸⣿⣿⣿⣿⣿⣿⠀⠀⠉⠻⣿⡀               - Adaptabilitat a diferents situacions
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⣾⣿⣿⣿⣿⣿⣿⣆⠂                     - Aprenentatge ràpid amb ganes de nou coneixement        
-⠀⠀⠀⠀⠀⠀⠀⠀⣼⣿⣿⣿⡿⣿⣿⣿⣿⡄⠀⠀⠀                 - Molta motivació
-⠀⠀⠀⠀⠀⠀⠀⢠⣿⣿⠿⠟⠀⠀⠻⣿⣿⡇⠀⠀⠀ ⠀
-⠀⠀⠀⠀⠀⠀⢀⣾⡿⠃⠀⠀⠀⠀⠀⠘⢿⣿⡀⠀⠀⠀            
-⠀⠀⠀⠀⠀⣰⣿⡟⠀⠀⠀⠀⠀⠀⠀⠀⢸⣿⣷⡀⠀⠀
-⠀⠀⠀⠀⢠⣿⠟⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠻⣿⣧⠀⠀ 
-⠀⠀⠀⢀⣿⠃⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⣿⣆⠀
-⠀⠀⠠⢾⠇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⣿⣷⡤⠄
-```
-# **Llenguatges & eines que conec**
-
-<p align="left">
-   <code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/html.png" alt="HTML" title="HTML"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/css.png" alt="CSS" title="CSS"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/pycharm.png" alt="PyCharm" title="PyCharm"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/visual_studio_code.png" alt="Visual Studio Code" title="Visual Studio Code"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/python.png" alt="Python" title="Python"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/docker.png" alt="Docker" title="Docker"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/linux.png" alt="Linux" title="Linux"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/ubuntu.png" alt="Ubuntu" title="Ubuntu"/></code>
-   <code><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" alt="Kotlin" width="50"/></code>
-   <code><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" alt="Android" width="50"/></code>
-   <code><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"></code> 
-   <code><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" width="50"/></code>
+<p align="center">
+  <img src="assets/terminal.svg" alt="Terminal amb el perfil de Youssef D." width="100%">
 </p>
-
-# Projectes destacats
-
-* **Aplicació Android en Kotlin** — desenvolupada com a treball de recerca.
-* **Projectes web** amb HTML i CSS.
-* **Scripts útils** en Python.
-
-# Estadístiques de GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Youssef-Da&show_icons=true&theme=tokyonight" />
-  <br/>
-  <img src="https://komarev.com/ghpvc/?username=Youssef-Da&label=PROFILE+VIEWS&style=for-the-badge&color=brightgreen">
+  <img src="assets/status.svg" alt="Estat actual i recorregut de Youssef" width="100%">
 </p>
-╚═══════════════════════════════════════════════════════════════════════════════════╝
+
+### `❯ ls ~/eines`
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Arch%20Linux-0a111a?style=for-the-badge&logo=archlinux&logoColor=1793D1&labelColor=0a111a" alt="Arch Linux">
+  <img src="https://img.shields.io/badge/Linux-0a111a?style=for-the-badge&logo=linux&logoColor=1793D1&labelColor=0a111a" alt="Linux">
+  <img src="https://img.shields.io/badge/Ubuntu-0a111a?style=for-the-badge&logo=ubuntu&logoColor=1793D1&labelColor=0a111a" alt="Ubuntu">
+  <img src="https://img.shields.io/badge/Docker-0a111a?style=for-the-badge&logo=docker&logoColor=1793D1&labelColor=0a111a" alt="Docker">
+  <img src="https://img.shields.io/badge/Python-0a111a?style=for-the-badge&logo=python&logoColor=1793D1&labelColor=0a111a" alt="Python">
+  <img src="https://img.shields.io/badge/Kotlin-0a111a?style=for-the-badge&logo=kotlin&logoColor=1793D1&labelColor=0a111a" alt="Kotlin">
+  <img src="https://img.shields.io/badge/Android-0a111a?style=for-the-badge&logo=android&logoColor=1793D1&labelColor=0a111a" alt="Android">
+  <img src="https://img.shields.io/badge/HTML5-0a111a?style=for-the-badge&logo=html5&logoColor=1793D1&labelColor=0a111a" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS-0a111a?style=for-the-badge&logo=css&logoColor=1793D1&labelColor=0a111a" alt="CSS">
+  <img src="https://img.shields.io/badge/Oracle-0a111a?style=for-the-badge&logo=files&logoColor=1793D1&labelColor=0a111a" alt="Oracle">
+  <img src="https://img.shields.io/badge/PowerShell-0a111a?style=for-the-badge&logo=gnubash&logoColor=1793D1&labelColor=0a111a" alt="PowerShell">
+  <img src="https://img.shields.io/badge/PyCharm-0a111a?style=for-the-badge&logo=pycharm&logoColor=1793D1&labelColor=0a111a" alt="PyCharm">
+  <img src="https://img.shields.io/badge/VS%20Code-0a111a?style=for-the-badge&logo=vscodium&logoColor=1793D1&labelColor=0a111a" alt="VS Code">
+  <img src="https://img.shields.io/badge/GitHub-0a111a?style=for-the-badge&logo=github&logoColor=1793D1&labelColor=0a111a" alt="GitHub">
+</p>
+
+### `❯ ls -l ~/projectes`
+
+| Projecte | Descripció |
+|---|---|
+| 📱 **Aplicació Android** | Desenvolupada en Kotlin com a treball de recerca |
+| 🌐 **Projectes web** | Pàgines amb HTML i CSS |
+| 🐍 **Scripts útils** | Petites eines en Python |
+| 🖥️ **[ASO · 2n ASIX](https://github.com/Youssef-Da/ASO--2nASIX)** | Repositori amb scripts en PowerShell |
+
+### `❯ ./snake.sh --menja-commits`
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Youssef-Da/Youssef-Da/output/snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/Youssef-Da/Youssef-Da/output/snake.svg" alt="Serp menjant les contribucions de GitHub" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Youssef-Da&label=VISITES&style=for-the-badge&color=1793D1" alt="Visites al perfil">
+</p>

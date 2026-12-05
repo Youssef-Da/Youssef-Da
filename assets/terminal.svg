@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="540" viewBox="0 0 900 540" role="img" aria-label="Terminal amb el perfil de Youssef D.: estudiant de CFGS ASIX">
+<style>
+text{font-family:'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace;font-size:14px;white-space:pre}
+.l,.logo{opacity:0;animation:in .35s ease-out forwards}
+.logo{fill:#1793d1;font-size:13px;font-weight:bold}
+.b{fill:#3fb0e8;font-weight:bold}.w{fill:#e6edf3}.d{fill:#2f5f7f}.c{fill:#7cc9f0}
+.cur{fill:#3fb0e8;opacity:0;animation:blink 1s steps(1) 4s infinite}
+@keyframes in{to{opacity:1}}
+@keyframes blink{0%{opacity:1}50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.l,.logo{animation:none;opacity:1}.cur{animation:none;opacity:1}}
+</style>
+<rect x="1" y="1" width="898" height="538" rx="12" fill="#0a111a" stroke="#1793d1" stroke-width="1.5"/>
+<path d="M1 36H899" stroke="#16324a"/>
+<circle cx="22" cy="19" r="6" fill="#ff5f57"/><circle cx="42" cy="19" r="6" fill="#febc2e"/><circle cx="62" cy="19" r="6" fill="#28c840"/>
+<text x="450" y="24" text-anchor="middle" class="c">youssef@arch: ~</text>
+<text xml:space="preserve" x="28" y="70" class="l" style="animation-delay:0.20s"><tspan class="b">youssef@arch</tspan><tspan class="w"> ~ ❯ </tspan><tspan class="w">neofetch</tspan></text>
+<text xml:space="preserve" x="28" y="112" class="logo" style="animation-delay:0.70s">                       o.</text>
+<text xml:space="preserve" x="28" y="127" class="logo" style="animation-delay:0.75s">                      .##.</text>
+<text xml:space="preserve" x="28" y="142" class="logo" style="animation-delay:0.80s">                     .####.</text>
+<text xml:space="preserve" x="28" y="157" class="logo" style="animation-delay:0.85s">                    .######:</text>
+<text xml:space="preserve" x="28" y="172" class="logo" style="animation-delay:0.90s">                   :########:</text>
+<text xml:space="preserve" x="28" y="187" class="logo" style="animation-delay:0.95s">                  :##########:</text>
+<text xml:space="preserve" x="28" y="202" class="logo" style="animation-delay:1.00s">                  &#x27;###########.</text>
+<text xml:space="preserve" x="28" y="217" class="logo" style="animation-delay:1.05s">                .#o.**#########.</text>
+<text xml:space="preserve" x="28" y="232" class="logo" style="animation-delay:1.10s">               .#####oo#########.</text>
+<text xml:space="preserve" x="28" y="247" class="logo" style="animation-delay:1.15s">              .##################.</text>
+<text xml:space="preserve" x="28" y="262" class="logo" style="animation-delay:1.20s">             .####################o</text>
+<text xml:space="preserve" x="28" y="277" class="logo" style="animation-delay:1.25s">            o######################o</text>
+<text xml:space="preserve" x="28" y="292" class="logo" style="animation-delay:1.30s">           o###########*############o</text>
+<text xml:space="preserve" x="28" y="307" class="logo" style="animation-delay:1.35s">         :o#########*&#x27;    &#x27;*#########o:</text>
+<text xml:space="preserve" x="28" y="322" class="logo" style="animation-delay:1.40s">        :##########*        *##########:</text>
+<text xml:space="preserve" x="28" y="337" class="logo" style="animation-delay:1.45s">       .###########          ###########.</text>
+<text xml:space="preserve" x="28" y="352" class="logo" style="animation-delay:1.50s">      .###########b          d#######o***.</text>
+<text xml:space="preserve" x="28" y="367" class="logo" style="animation-delay:1.55s">     o############b          d##########o.</text>
+<text xml:space="preserve" x="28" y="382" class="logo" style="animation-delay:1.60s">    o#########***&#x27;&#x27;          &#x27;&#x27;***#########o</text>
+<text xml:space="preserve" x="28" y="397" class="logo" style="animation-delay:1.65s">  :d#####**&#x27;:                      :&#x27;**#####</text>
+<text xml:space="preserve" x="28" y="412" class="logo" style="animation-delay:1.70s"> .##**&#x27;:                                :&#x27;*#</text>
+<text xml:space="preserve" x="28" y="427" class="logo" style="animation-delay:1.75s">:*&#x27;:</text>
+<text xml:space="preserve" x="440" y="125" class="l" style="animation-delay:1.20s"><tspan class="b">youssef</tspan><tspan class="w">@</tspan><tspan class="b">github</tspan></text>
+<text xml:space="preserve" x="440" y="148" class="l" style="animation-delay:1.38s"><tspan class="d">──────────────────────────────────────</tspan></text>
+<text xml:space="preserve" x="440" y="171" class="l" style="animation-delay:1.56s"><tspan class="b">Nom       </tspan><tspan class="w">Youssef D.</tspan></text>
+<text xml:space="preserve" x="440" y="194" class="l" style="animation-delay:1.74s"><tspan class="b">Estudis   </tspan><tspan class="w">CFGS Administració de Sistemes</tspan></text>
+<text xml:space="preserve" x="440" y="217" class="l" style="animation-delay:1.92s"><tspan class="w">          Informàtics en Xarxa (ASIX)</tspan></text>
+<text xml:space="preserve" x="440" y="240" class="l" style="animation-delay:2.10s"><tspan class="b">Abans     </tspan><tspan class="w">Batxillerat</tspan></text>
+<text xml:space="preserve" x="440" y="263" class="l" style="animation-delay:2.28s"><tspan class="b">Aficions  </tspan><tspan class="w">Informàtica, videojocs, història</tspan></text>
+<text xml:space="preserve" x="440" y="286" class="l" style="animation-delay:2.46s"><tspan class="d">──────────────────────────────────────</tspan></text>
+<text xml:space="preserve" x="440" y="309" class="l" style="animation-delay:2.64s"><tspan class="b">Punts forts</tspan></text>
+<text xml:space="preserve" x="440" y="332" class="l" style="animation-delay:2.82s"><tspan class="c">  ▸ </tspan><tspan class="w">Capacitat per treballar en equip</tspan></text>
+<text xml:space="preserve" x="440" y="355" class="l" style="animation-delay:3.00s"><tspan class="c">  ▸ </tspan><tspan class="w">Adaptabilitat a diferents situacions</tspan></text>
+<text xml:space="preserve" x="440" y="378" class="l" style="animation-delay:3.18s"><tspan class="c">  ▸ </tspan><tspan class="w">Aprenentatge ràpid i ganes de saber més</tspan></text>
+<text xml:space="preserve" x="440" y="401" class="l" style="animation-delay:3.36s"><tspan class="c">  ▸ </tspan><tspan class="w">Molta motivació</tspan></text>
+<rect class="l" style="animation-delay:3.6s" x="440" y="430" width="34" height="18" fill="#0b3d5c"/>
+<rect class="l" style="animation-delay:3.6s" x="474" y="430" width="34" height="18" fill="#0f5a85"/>
+<rect class="l" style="animation-delay:3.6s" x="508" y="430" width="34" height="18" fill="#1793d1"/>
+<rect class="l" style="animation-delay:3.6s" x="542" y="430" width="34" height="18" fill="#3fb0e8"/>
+<rect class="l" style="animation-delay:3.6s" x="576" y="430" width="34" height="18" fill="#7cc9f0"/>
+<rect class="l" style="animation-delay:3.6s" x="610" y="430" width="34" height="18" fill="#b6e2f8"/>
+<text xml:space="preserve" x="28" y="500" class="l" style="animation-delay:3.90s"><tspan class="b">youssef@arch</tspan><tspan class="w"> ~ ❯ </tspan></text>
+<rect class="cur" x="171" y="487" width="9" height="17"/>
+</svg>
