@@ -25,6 +25,20 @@
   <img src="https://img.shields.io/badge/GitHub-0a111a?style=for-the-badge&logo=github&logoColor=1793D1&labelColor=0a111a" alt="GitHub">
 </p>
 
+### `❯ ./oculus-mundi --projecte-destacat`
+
+<a href="https://youssef-da.github.io/oculus-mundi/">
+  <img src="https://raw.githubusercontent.com/Youssef-Da/oculus-mundi/main/docs/img/banner.png" alt="Oculus Mundi: globus terraqüi amb els conflictes armats actius, les zones de control i els esdeveniments de les últimes 24 hores" width="100%">
+</a>
+
+**[Oculus Mundi](https://youssef-da.github.io/oculus-mundi/)** ("l'ull del món") és un mapa web que mostra les guerres actives del planeta. Des de lluny es veu la Terra amb cada conflicte marcat; en clicar-ne un, el mapa hi vola i ensenya:
+
+- **Qui controla què:** el territori de cada facció i les zones disputades, amb la data de revisió i les fonts.
+- **Què ha passat:** els atacs i combats de les últimes 48 hores, cadascun enllaçat a la notícia d'origen.
+- **Què se'n diu:** les últimes notícies del conflicte, en castellà i anglès.
+
+Les dades s'actualitzen soles cada hora amb GitHub Actions a partir de [GDELT](https://www.gdeltproject.org/), sense servidor ni claus. Fet amb TypeScript, MapLibre GL i Vite, publicat a GitHub Pages. El codi és a [GitHub](https://github.com/Youssef-Da/oculus-mundi).
+
 ### `❯ ls -l ~/projectes`
 
 | Projecte | Descripció |
@@ -34,7 +48,7 @@
 | 🐍 **Scripts útils** | Petites eines en Python |
 | 🖥️ **[ASO · 2n ASIX](https://github.com/Youssef-Da/ASO--2nASIX)** | Repositori amb scripts en PowerShell |
 | 📝 **[Dictats-v2 · Ni una falta](https://github.com/Yas-426/dictats-v2)** | Col·laboració al projecte de Yas-426 per practicar l'ortografia catalana: correccions, nova veu, logotip i documentació |
-| 🌍 **[Oculus Mundi](https://youssef-da.github.io/oculus-mundi/)** | Mapa mundial dels conflictes armats actius: zones de control, esdeveniments de les últimes 48 h i notícies, actualitzat cada hora amb GDELT ([codi](https://github.com/Youssef-Da/oculus-mundi)) |
+| 🌍 **[Oculus Mundi](https://github.com/Youssef-Da/oculus-mundi)** | Mapa mundial dels conflictes armats actius, actualitzat cada hora ([veure el mapa](https://youssef-da.github.io/oculus-mundi/)) |
 
 ### `❯ ./snake.sh --menja-commits`
 
