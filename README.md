@@ -34,6 +34,7 @@
 | 🐍 **Scripts útils** | Petites eines en Python |
 | 🖥️ **[ASO · 2n ASIX](https://github.com/Youssef-Da/ASO--2nASIX)** | Repositori amb scripts en PowerShell |
 | 📝 **[Dictats-v2 · Ni una falta](https://github.com/Yas-426/dictats-v2)** | Col·laboració al projecte de Yas-426 per practicar l'ortografia catalana: correccions, nova veu, logotip i documentació |
+| 🌍 **[Oculus Mundi](https://youssef-da.github.io/oculus-mundi/)** | Mapa mundial dels conflictes armats actius: zones de control, esdeveniments de les últimes 48 h i notícies, actualitzat cada hora amb GDELT ([codi](https://github.com/Youssef-Da/oculus-mundi)) |
 
 ### `❯ ./snake.sh --menja-commits`
 
