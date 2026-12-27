@@ -35,6 +35,10 @@
 | 🌍 **[Oculus Mundi](https://github.com/Youssef-Da/oculus-mundi)** | Mapa web dels conflictes armats actius sobre un globus 3D. En clicar un conflicte mostra qui controla cada zona, els atacs i combats de les últimes 48 h i les últimes notícies. Les dades s'actualitzen soles cada hora des de GDELT amb GitHub Actions, sense servidor ni claus. TypeScript, MapLibre GL i GitHub Pages |
 | 🏛️ **[Vestigia Mundi](https://github.com/Youssef-Da/vestigia-mundi)** | Atles interactiu del Patrimoni Mundial en perill: llocs bombardejats, espoliats o amenaçats per l'urbanisme, amb fitxa, foto i història de cada un, i una línia del temps de 1979 fins avui. 95 llocs culturals i naturals de tot el món, amb el patrimoni destruït fora de la llista i la resta del Patrimoni Mundial de fons. JavaScript, Leaflet i GitHub Pages |
 
+<p align="center">
+  <img src="assets/git-push.svg" alt="Braç robòtic que agafa commits d'una filera i els deixa a l'altra, com un git push" width="100%">
+</p>
+
 ### `❯ ./snake.sh --menja-commits`
 
 <p align="center">
